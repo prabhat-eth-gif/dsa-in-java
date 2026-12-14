@@ -14,3 +14,11 @@ Input:
 
 Output:
 [1,2,3,4,5]
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/prabhat-eth-gif/dsa-in-java/tree/master/0083-remove-duplicates-from-sorted-list) |
+<!---LeetCode Topics End-->
