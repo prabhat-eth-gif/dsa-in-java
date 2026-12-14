@@ -23,6 +23,7 @@ Output:
 | [0021-merge-two-sorted-lists](https://github.com/prabhat-eth-gif/dsa-in-java/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/prabhat-eth-gif/dsa-in-java/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/prabhat-eth-gif/dsa-in-java/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/prabhat-eth-gif/dsa-in-java/tree/master/0142-linked-list-cycle-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -31,12 +32,15 @@ Output:
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/prabhat-eth-gif/dsa-in-java/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/prabhat-eth-gif/dsa-in-java/tree/master/0142-linked-list-cycle-ii) |
 ## Two Pointers
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/prabhat-eth-gif/dsa-in-java/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/prabhat-eth-gif/dsa-in-java/tree/master/0142-linked-list-cycle-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/prabhat-eth-gif/dsa-in-java/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/prabhat-eth-gif/dsa-in-java/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
